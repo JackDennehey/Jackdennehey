@@ -36,4 +36,4 @@ I'm a business student at Penn State with an interest in technology, cloud compu
 
 ## Connect With Me
 
-- LinkedIn: https://linkedin.com/in/jackdennehe
+- LinkedIn: https://linkedin.com/in/jackdennehey
